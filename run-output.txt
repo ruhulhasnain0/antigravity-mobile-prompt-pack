@@ -1,0 +1,19 @@
+--- Case 1: Pakistan, naya Android, free plan ---
+Phone: android 15 | Age: 24 | Country: Pakistan | Plan: Free
+ELIGIBLE: YES
+Mode: Remote Agents (cloud) + Remote Control (apna computer)
+  - Pakistan supported hai - personal Google account se chalega.
+  - Free plan: Remote Agents chalega, lekin WEEKLY QUOTA hai - unlimited nahi.
+  - Settings > Usage me apna quota check karo.
+  - Safety: Settings > Permissions > Remote ko Request Review par rakho, Turbo par nahi.
+
+--- Case 2: Pakistan, purana Android ---
+Phone: android 12 | Age: 24 | Country: Pakistan | Plan: Free
+ELIGIBLE: NO
+  - Android 12 purana hai - Android 14 ya naya chahiye.
+
+--- Case 3: iPhone, UK ---
+Phone: ios 26 | Age: 30 | Country: UK | Plan: Pro
+ELIGIBLE: NO
+  - UK me mobile app abhi nahi hai (EEA, UK, Switzerland excluded).
+
